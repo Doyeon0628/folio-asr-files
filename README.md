@@ -1,7 +1,7 @@
 # folio-asr-files
 
 Folio 회의 자막 기록 확장(받아쓰기 실험판)의 `setup.exe`가 내려받는 공개 프로그램과 모델입니다. 회사 자료는 없습니다.
-파일은 [릴리스](https://github.com/Doyeon0628/folio-asr-files/releases)에 있고, setup이 SHA-256으로 확인한 뒤 씁니다.
+setup은 `raw.githubusercontent.com`에서 받아 SHA-256으로 확인한 뒤 씁니다. GitHub은 100MB 넘는 파일을 저장소에 두지 못해 모델은 `funasr/`에 95MiB 조각 9개(`.part1`~`.part9`)로 나눠 두었고, setup이 이어 붙인 뒤 전체 해시를 봅니다. 손으로 합치려면 `copy /b part1+part2+…+part9 Fun-ASR-MLT-Nano-2512-Q8_0.gguf`.
 
 | 파일 | 크기 (바이트) | SHA-256 | 출처와 라이선스 |
 |---|---|---|---|
