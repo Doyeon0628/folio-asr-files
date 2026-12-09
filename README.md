@@ -1,0 +1,10 @@
+# folio-asr-files
+
+Folio 회의 자막 기록 확장(받아쓰기 실험판)의 `setup.exe`가 내려받는 공개 프로그램과 모델입니다. 회사 자료는 없습니다.
+파일은 [릴리스](https://github.com/Doyeon0628/folio-asr-files/releases)에 있고, setup이 SHA-256으로 확인한 뒤 씁니다.
+
+| 파일 | 크기 (바이트) | SHA-256 | 출처와 라이선스 |
+|---|---|---|---|
+| `folio-transcribe-win-x64.zip` | 3,037,709 | `401aefc3979d4abf9ee11ed26c759491a72c6ae0f585fc7f97a7e23ca1c67b08` | [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) 커밋 fcdf11ce를 소스에서 Windows x64용으로 빌드 (MIT). 안에 LICENSE.txt, THIRD-PARTY-LICENSES.md |
+| `Fun-ASR-MLT-Nano-2512-Q8_0.gguf` | 891,271,392 | `419d350b220d5a1d398740ec1511c8ea751517f2157043a73a399b76b60f21e4` | [handy-computer/Fun-ASR-MLT-Nano-2512-gguf](https://huggingface.co/handy-computer/Fun-ASR-MLT-Nano-2512-gguf) 그대로. 원 모델 [FunAudioLLM/Fun-ASR-MLT-Nano-2512](https://huggingface.co/FunAudioLLM/Fun-ASR-MLT-Nano-2512) (Alibaba Group). [FUNASR-MODEL-LICENSE.txt](FUNASR-MODEL-LICENSE.txt) (FunASR Model License 1.1), 변환 내역 [FUNASR-NOTICE.txt](FUNASR-NOTICE.txt) |
+| `folio-diar-win-x64.zip` | 45,641,290 | `4f0f8c475740ce6592f7faed848afc5630bceadac7f90cc3428e409a10a89ff3` | sherpa-onnx 2.0.3 (Apache-2.0), pyannote segmentation-3.0 (MIT), NeMo TitaNet small (CC-BY-4.0)의 공식 파일 그대로. 출처는 안의 README.txt |
